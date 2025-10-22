@@ -1,2 +1,4 @@
-This is Version - 1 
+This is Version - 2 
 a=int(input("enter a number"))
+if a%2==0;
+	print("even")
